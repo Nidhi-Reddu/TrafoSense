@@ -1,0 +1,17 @@
+{
+  "_comment": "Fill this from the OFFICIAL Odisha Hackathon data dictionary. Until `configured` is true, dataset validation and training refuse to run. Nothing here is assumed.",
+  "configured": false,
+  "transformer_id_column": null,
+  "timestamp_column": null,
+  "target_column": null,
+  "label_map": {},
+  "positive_labels": [],
+  "numeric_features": [],
+  "categorical_features": [],
+  "required_columns": [],
+  "rolling_window": 5,
+  "split": "group",
+  "min_rows": 500,
+  "min_test_positives": 30,
+  "prediction_horizon": null
+}
